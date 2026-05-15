@@ -1,6 +1,7 @@
 # PHARES Wiki Pages
 
 ## English
+- [PHARES Wiki Home](Home)
 - [Contact](Contact)
 - [Visualisation portal](Visualisation-portal)
 - [APIs for data access](APIs-for-data-access)
