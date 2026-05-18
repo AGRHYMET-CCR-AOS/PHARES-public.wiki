@@ -9,18 +9,18 @@
 - [Models, data and forecasting chains](Models,-data-and-forecasting-chains)
 - [Terminology](Terminology)
 - [Exercises](Exercises_en)
-  - [How-to-link-e‐mail-to-Google](How-to-link-e‐mail-to-Google)
+  - [How to link e‐mail to Google](How-to-link-e‐mail-to-Google)
 
 ## Francais
 - [Accueil](Home)
 - [Contact](Contact)
-- [Visualisation portal](Visualisation-portal)
-- [APIs for data access](APIs-for-data-access)
-- [FANFAR system](FANFAR-system)
-- [Models, data and forecasting chains](Models,-data-and-forecasting-chains)
-- [Terminology](Terminology)
-- [Exercises](Exercises_en)
-  - [How-to-link-e‐mail-to-Google](How-to-link-e‐mail-to-Google)
+- [Portail de visualisation](Visualisation-portal)
+- [API pour l’accès aux données](APIs-for-data-access)
+- [Système FANFAR](FANFAR-system)
+- [Modèles, données et chaînes de prévision](Models,-data-and-forecasting-chains)
+- [Terminologie](Terminology)
+- [Exercises](Exercises)
+  - [Comment lier une adresse e-mail à Google](How-to-link-e‐mail-to-Google)
 
 
 
