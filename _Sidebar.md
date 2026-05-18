@@ -16,7 +16,7 @@
 - [Contact](Contact)
 - [Portail de visualisation](Portail-de-visualisation)
 - [API pour l’accès aux données](API-pour-l’accès-aux-données)
-- [Système FANFAR](FANFAR-system)
+- [Système FANFAR](Système-FANFAR)
 - [Modèles, données et chaînes de prévision](Models,-data-and-forecasting-chains)
 - [Terminologie](Terminology)
 - [Exercises](Exercises)
