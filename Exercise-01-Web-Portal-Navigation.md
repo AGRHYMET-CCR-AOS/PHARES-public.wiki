@@ -42,11 +42,12 @@ Available tools include:
 Fig.  Overview of the platform
 
 # 4. Practical Exercise Tasks
-Task 1 – Open the Platform
-Task 2 – Navigate on the Map
-Task 3 – Explore Forecast Dates
-Task 4– Analyze a Current or Past Event
-Task 5 – Explore Available Models
-Task 6 – Interpret Severity Level Maps
-Task 7 – Identify Flood-Risk Areas
-Task 8 – Analyze Severity Evolution Across Forecast Dates
+
+- [Task 1 – Open the Platform](#task-1--open-the-platform)
+- [Task 2 – Navigate on the Map](#task-2--navigate-on-the-map)
+- [Task 3 – Explore Forecast Dates](#task-3--explore-forecast-dates)
+- [Task 4 – Analyze a Current or Past Event](#task-4--analyze-a-current-or-past-event)
+- [Task 5 – Explore Available Models](#task-5--explore-available-models)
+- [Task 6 – Interpret Severity Level Maps](#task-6--interpret-severity-level-maps)
+- [Task 7 – Identify Flood-Risk Areas](#task-7--identify-flood-risk-areas)
+- [Task 8 – Analyze Severity Evolution Across Forecast Dates](#task-8--analyze-severity-evolution-across-forecast-dates)
