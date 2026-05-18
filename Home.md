@@ -1,4 +1,4 @@
-# PHARES Wiki (EN)# 
+# PHARES Wiki (EN)
 Welcome to the wiki pages for the [Platform for Hydroclimatic forecasting and Alerts for Resilient Ecosystems and Societies (PHARES) in West Africa and Sahel](http://phares-agrhymet.cilss.int/). PHARES is a cloud-based multi-model platform for operational forecasting of hydro-climatic extremes that has been developed based on a long-term collaboration and joint achievements between AGRHYMET, SMHI and others. From start PHARES incorporates the hydrological forecasting system FANFAR. However, PHARES will be extended with more systems in the future.
 
 This wiki provides user guides, documentation, explanations and exercises to help you make the most of the platform. If you have more questions, do not hestitate to get in touch with the team behind PHARES.
