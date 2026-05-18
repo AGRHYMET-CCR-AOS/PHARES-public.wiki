@@ -53,7 +53,7 @@ Fig.  Overview of the platform
 - [Task 8 – Analyze Severity Evolution Across Forecast Dates](#task-8--analyze-severity-evolution-across-forecast-dates)
 
 
-Task 1 – Open the Platform
+## Task 1 – Open the Platform
 Instructions
 1. Open the PHARES portal in your browser; 
 2. Observe the interface structure; 
