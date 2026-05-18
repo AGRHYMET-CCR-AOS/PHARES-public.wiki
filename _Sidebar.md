@@ -8,7 +8,7 @@
 - [FANFAR system](FANFAR-system)
 - [Models, data and forecasting chains](Models,-data-and-forecasting-chains)
 - [Terminology](Terminology)
-- [Exercises](Exercises)
+- [Exercises](Exercises_en)
   - [How-to-link-e‐mail-to-Google](How-to-link-e‐mail-to-Google)
 
 ## Francais
