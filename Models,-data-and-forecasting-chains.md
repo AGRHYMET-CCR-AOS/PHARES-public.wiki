@@ -9,9 +9,9 @@ The table below lists the configurations of the different forecast chains runnin
 
 
 **Column explanation**
-- **ID**: a numeric indentifier of the pipeline. Part of the name shown in the visualisation platform.
-- **Name**: short name of the forecast pipeline, as shown in the visualisation platform.
-- **System**: which forecasting system that the pipeline is part of.
+- **ID**: a numeric indentifier of the foreast chain. Part of the name shown in the visualisation platform.
+- **Name**: short name of the forecast chain, as shown in the visualisation platform.
+- **System**: which forecasting system that the foreast chain is part of.
 - **Hydrological model**: the hydrological model used in the simulations.
 - **Meteorological analysis data**: the meteorological forcing data used to initialize the hydrological model (i.e. for past dates up to now).
 - **Meteorological forecast data**: the meteorological forcing data used to forecast a future period.
