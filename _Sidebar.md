@@ -17,7 +17,7 @@
 - [Portail de visualisation](Portail-de-visualisation)
 - [API pour l’accès aux données](API-pour-l’accès-aux-données)
 - [Système FANFAR](Système-FANFAR)
-- [Modèles, données et chaînes de prévision](Models,-data-and-forecasting-chains)
+- [Modèles, données et chaînes de prévision](Modeles,-donnees-et-chaines-de-prevision)
 - [Terminologie](Terminology)
 - [Exercises](Exercises)
   - [Comment lier une adresse e-mail à Google](How-to-link-e‐mail-to-Google)
