@@ -9,6 +9,7 @@ Bienvenue sur les pages wiki de la [Plateforme Hydro-climatique de prévisions e
 Ce wiki fournit des guides d’utilisation, de la documentation, des explications et des exercices afin de vous aider à tirer le meilleur parti de la plateforme. Si vous avez d’autres questions, n’hésitez pas à contacter l’équipe derrière PHARES. 
 
 
-***
 ## Search
 [Click here to search wiki](https://github.com/AGRHYMET-CCR-AOS/PHARES-public/search?q=repo%3AAGRHYMET-CCR-AOS%2FPHARES-public&type=wikis)
+
+***
