@@ -14,7 +14,7 @@
   - Web Portal Navigation
     - [Exercise 01 – Web Portal Navigation](Exercise-01-Web-Portal-Navigation)
   - Flood Risk Analysis
-    - [Exercise 02 – Flood Risk Analysis](Exercise-02-Flood-Risk-Analysis)
+    - [Exercise 02 – Data Extraction and Processing with FastAPI)
   - Time Series Analysis
     - [Exercise 03 – Time Series Analysis](Exercise-03-Time-Series-Analysis)
 
