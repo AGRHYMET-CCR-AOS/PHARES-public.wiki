@@ -51,3 +51,14 @@ Fig.  Overview of the platform
 - [Task 6 – Interpret Severity Level Maps](#task-6--interpret-severity-level-maps)
 - [Task 7 – Identify Flood-Risk Areas](#task-7--identify-flood-risk-areas)
 - [Task 8 – Analyze Severity Evolution Across Forecast Dates](#task-8--analyze-severity-evolution-across-forecast-dates)
+
+
+Task 1 – Open the Platform
+Instructions
+1. Open the PHARES portal in your browser; 
+2. Observe the interface structure; 
+3. Identify: 
+  * Forecast date; 
+  * Selected model; 
+  * Forecast lead times; 
+  * Main map area. 
