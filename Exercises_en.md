@@ -1,0 +1,1 @@
+This page groups a set of exercises related to PHARES
