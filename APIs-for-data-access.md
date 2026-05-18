@@ -1,7 +1,7 @@
 **PHARES APIs**
 ---
 
-The following Application Programming Interfaces (APIs) are available to access forecasts data from different [forecasting chains](home/04-forecast-pipelines) in PHARES.
+The following Application Programming Interfaces (APIs) are available to access forecasts data from different [forecasting chains](Models,-data-and-forecasting-chains) in PHARES.
 
 | Name | Access | Geographic domain | Status | Link |
 | ------ | ------ | ------ | ------ | ------ |
