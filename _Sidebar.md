@@ -9,7 +9,7 @@
 - [Models, data and forecasting chains](Models,-data-and-forecasting-chains)
 - [Terminology](Terminology)
 - [Exercises](Exercises)
-  - [How to link email to Google](How-to-link-email-to-Google)
+  - [How-to-link-e‐mail-to-Google](How-to-link-e‐mail-to-Google)
 
 ## Francais
 
