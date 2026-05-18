@@ -13,7 +13,16 @@
 
 ## Francais
 - [Accueil](Home)
-- 
+- [Contact](Contact)
+- [Visualisation portal](Visualisation-portal)
+- [APIs for data access](APIs-for-data-access)
+- [FANFAR system](FANFAR-system)
+- [Models, data and forecasting chains](Models,-data-and-forecasting-chains)
+- [Terminology](Terminology)
+- [Exercises](Exercises_en)
+  - [How-to-link-e‐mail-to-Google](How-to-link-e‐mail-to-Google)
+
+
 
 ## Search
 [Search wiki](https://github.com/AGRHYMET-CCR-AOS/PHARES-public/search?q=repo%3AAGRHYMET-CCR-AOS%2FPHARES-public&type=wikis)
