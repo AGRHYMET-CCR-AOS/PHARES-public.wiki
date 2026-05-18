@@ -1,7 +1,7 @@
-# Gmail account
+## Gmail account
 No action needed, your account is already linked to Google. You may however need to set up 2-factor authentication for the account to work with PHARES. Navigate to <https://myaccount.google.com/> > Security > 2-step verification and add desired method(s): Authenticator App, SMS, Prompt, Codes for printing etc.
 
-# Other e-mail account
+## Other e-mail account
 1. Go to the Google Account sign-up page: <https://accounts.google.com/signup>
 2. Start account creation. Click the "Create account" button, and in the dropdown, select "For my personal use."
 3. Enter Your Name and Basic Info. 
