@@ -23,7 +23,7 @@
 - [Portail de visualisation](Portail-de-visualisation)
 - [API pour l’accès aux données](API-pour-l’accès-aux-données)
 - [Système FANFAR](Système-FANFAR)
-- [Modèles, données et chaînes de prévision](Models,-data-and-forecasting-chains)
+- [Modèles, données et chaînes de prévision](Mod%C3%A8les,-donn%C3%A9es-et-cha%C3%AEnes-de-pr%C3%A9vision)
 - [Terminologie](Terminology)
 - [Exercises](Exercises)
   - Account Configuration
