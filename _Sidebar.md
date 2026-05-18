@@ -11,11 +11,10 @@
 - [Exercises](Exercises)
   - Account Configuration
     - [How to link e‐mail to Google](How-to-link-e‐mail-to-Google)
-  - Web Portal Navigation
+  - Web Portal Navigation & Flood Risk Analysis
     - [Exercise 01 – Web Portal Navigation](Exercise-01-Web-Portal-Navigation)
-  - Flood Risk Analysis
-    - [Exercise 02 – Data Extraction and Processing with FastAPI)
-  - Time Series Analysis
+  - Data Extraction and Processing
+    - [Exercise 02 – Data Extraction and Processing with FastAPI](Exercise-02-Data-Extraction-and-Processing-with-FastAPI)
     - [Exercise 03 – Time Series Analysis](Exercise-03-Time-Series-Analysis)
 
 ## Francais
