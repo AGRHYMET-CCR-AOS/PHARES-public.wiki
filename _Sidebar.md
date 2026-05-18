@@ -9,7 +9,14 @@
 - [Models, data and forecasting chains](Models,-data-and-forecasting-chains)
 - [Terminology](Terminology)
 - [Exercises](Exercises)
-  - [How to link e‐mail to Google](How-to-link-e‐mail-to-Google)
+  - Account Configuration
+    - [How to link e‐mail to Google](How-to-link-e‐mail-to-Google)
+  - Web Portal Navigation
+    - [Exercise 01 – Web Portal Navigation](Exercise-01-Web-Portal-Navigation)
+  - Flood Risk Analysis
+    - [Exercise 02 – Flood Risk Analysis](Exercise-02-Flood-Risk-Analysis)
+  - Time Series Analysis
+    - [Exercise 03 – Time Series Analysis](Exercise-03-Time-Series-Analysis)
 
 ## Francais
 - [Accueil](Home)
