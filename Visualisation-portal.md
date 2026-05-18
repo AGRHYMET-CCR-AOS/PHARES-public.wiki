@@ -8,8 +8,8 @@ The portal provides maps for spatial oveview of the situation in all hydrologic 
 The web visualisation portal uses standard input formats (currently shapefiles, GeoPackages and NetCDF files). The portal is built with the visualisation tool HyVis developed by SMHI. 
 
 ## Example maps and graphs
-<img width="525" height="426" alt="image" src="https://github.com/user-attachments/assets/c333e9f7-379c-4869-b40d-e8c93f927277" />
-<img width="561" height="426" alt="image" src="https://github.com/user-attachments/assets/2ca7a82c-176e-4ad3-90bb-5a38712a6587" />
+<img width="493" height="400" alt="image" src="https://github.com/user-attachments/assets/c333e9f7-379c-4869-b40d-e8c93f927277" />
+<img width="526" height="426" alt="image" src="https://github.com/user-attachments/assets/2ca7a82c-176e-4ad3-90bb-5a38712a6587" />
 
 
 ## How to 
