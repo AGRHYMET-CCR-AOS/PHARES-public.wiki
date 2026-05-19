@@ -29,7 +29,7 @@
   - Configuration du compte
     - [Comment lier une adresse e-mail à Google](How-to-link-e‐mail-to-Google)
   - Navigation dans le portail web et analyse du risque d’inondation
-    - [Exercice 01 – Navigation dans le portail web](Exercise-01-Web-Portal-Navigation)
+    - [Exercice 01 – Navigation dans le portail web](Exercice-01-Navigation-dans-le-portail-web)
   - Extraction et traitement des données
     - [Exercice 02 – Extraction et traitement des données avec FastAPI](Exercise-02-Data-Extraction-and-Processing-with-FastAPI)
     - [Exercice 03 – Analyse des séries temporelles](Exercise-03-Time-Series-Analysis)
