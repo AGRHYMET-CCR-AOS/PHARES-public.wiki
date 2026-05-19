@@ -21,4 +21,3 @@ The following data is available in the static folder (no. 1)
 * subbasins_pourpoint_coordinates.shp: Shapefile with polygons of subbasins (catchments) in the hydrological model HYPE.
 * stations-cout.gpkg: GeoPackage file with points showing the locations of hydrometric stations in the hydrological model HYPE.
 * thresholds-al-cout.txt: Textfile containing the flood hazard severity thresholds ("al") for discharge ("cout") from the HYPE model, for each subbasin. 
-*
