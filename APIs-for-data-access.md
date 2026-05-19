@@ -1,4 +1,4 @@
-## PHARES APIs
+# PHARES APIs
 
 The following Application Programming Interfaces (APIs) are available to access forecasts data from different [forecasting chains](Models,-data-and-forecasting-chains) in PHARES.
 
@@ -8,12 +8,15 @@ The following Application Programming Interfaces (APIs) are available to access 
 | WAS | Restricted | West Africa and Sahel | Operational data | https://api-was.phares-agrhymet.cilss.int/ |
 | BFA | Restricted | Burkina Faso | Operational data | https://api-bf-89447740177.europe-west4.run.app/api/ |
 
-## Access
+# Access
 - Make sure to have an account linked to Google. See [how to link email to Google](How-to-link-e‐mail-to-Google).
 - [Contact us](Contact) to ask for access
 
-## Data structure, folders and files
-Each API contains data for one or more storage zones, i.e. [forecasting chains](Models,-data-and-forecasting-chains) and an additional zone for storing bulletin templates. In each forecasting chain the data is structured into folders and then individual files. There are two types of folders:
+# Data structure, folders and files
+Each API contains data for one or more storage zones, i.e. [forecasting chains](Models,-data-and-forecasting-chains) and in some cases an additional zone for storing bulletin templates. In each forecasting chain the data is structured into folders and then individual files. The structure of these depend on forecasting system, which is presented in sub-sections below.
+
+## FANFAR system
+There are two types of folders:
 1. One folder with static data for the selected forecast chain. This folder is named "_static". 
 2. Folders with forecast for a specific forecast issue date. These are named by the date, i.e. YYYYMMDD, e.g. 20250815
 
