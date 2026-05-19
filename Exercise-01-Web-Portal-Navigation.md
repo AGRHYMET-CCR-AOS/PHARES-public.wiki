@@ -70,7 +70,9 @@ Instructions
    2. Locate your country; 
    3. Navigate to your operational basin; 
    4. Explore nearby river systems. 
+
 **Expected Outcome**
+
 Participants should be able to:
    - Move efficiently on the map; 
    - Identify their country and basin; 
@@ -86,8 +88,8 @@ Participants should be able to:
       - Longer lead-time forecasts. 
 
 **Questions**
-    - Which forecast day shows the highest streamflow? 
-    - Are forecast patterns stable across days? 
+   - Which forecast day shows the highest streamflow? 
+   - Are forecast patterns stable across days? 
 
 
 ## Task 4 – Analyze a Current or Past Event
