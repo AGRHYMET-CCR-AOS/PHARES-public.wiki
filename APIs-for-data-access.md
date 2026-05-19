@@ -48,4 +48,4 @@ The NetCDF files have dimensions time and id, where id corresponds to the subbas
 # Notes regarding specific API endpoints
 ## Visualisation > Generate map
 * Once you have selected a variable (see list above) you should use an appropriate color map (cmap) that fits with this variable. For continous variables, use continuous color maps; and for categorical variables use categorical colour maps. 
-* For the variable `cout_AL_QC` and `cout_AL`, we recommend to use the custom color map that shows the categories in the same way as on the visualisation portal. I.e. use `cout_AL_QC-polygon.xml` as cmap.
+* For the variable `cout_AL_QC`, we recommend to use the custom color map that shows the categories in the same way as on the visualisation portal. I.e. use `cout_AL_QC-polygon.xml` as cmap.
