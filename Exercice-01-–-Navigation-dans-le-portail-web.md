@@ -57,13 +57,13 @@ Fig. Vue d’ensemble de la plateforme
 # 4. Tâches pratiques de l’exercice
 
    - [Tâche 1 – Ouvrir la plateforme](#task-1)
-   - [Tâche 2 – Naviguer sur la carte](#tache-2--naviguer-sur-la-carte)
-   - [Tâche 3 – Explorer les dates de prévision](#tache-3--explorer-les-dates-de-prevision)
-   - [Tâche 4 – Analyser un événement actuel ou passé](#tache-4--analyser-un-evenement-actuel-ou-passe)
-   - [Tâche 5 – Explorer les modèles disponibles](#tache-5--explorer-les-modeles-disponibles)
-   - [Tâche 6 – Interpréter les cartes de niveaux de sévérité](#tache-6--interpreter-les-cartes-de-niveaux-de-severite)
-   - [Tâche 7 – Identifier les zones à risque d’inondation](#tache-7--identifier-les-zones-a-risque-dinondation)
-   - [Tâche 8 – Analyser l’évolution de la sévérité selon les dates de prévision](#tache-8--analyser-levolution-de-la-severite-selon-les-dates-de-prevision)
+   - [Tâche 2 – Naviguer sur la carte](#task-2)
+   - [Tâche 3 – Explorer les dates de prévision](#task-3)
+   - [Tâche 4 – Analyser un événement actuel ou passé](#task-4)
+   - [Tâche 5 – Explorer les modèles disponibles](#task-5)
+   - [Tâche 6 – Interpréter les cartes de niveaux de sévérité](#task-6)
+   - [Tâche 7 – Identifier les zones à risque d’inondation](#task-7)
+   - [Tâche 8 – Analyser l’évolution de la sévérité selon les dates de prévision](#task-8)
 
 <a id="task-1"></a>
 ## Tâche 1 – Ouvrir la plateforme
@@ -78,6 +78,7 @@ Fig. Vue d’ensemble de la plateforme
       * Les échéances de prévision ; 
       * La zone principale de la carte. 
 
+<a id="task-2"></a>
 ## Tâche 2 – Naviguer sur la carte
 
 ### Instructions
@@ -96,6 +97,7 @@ Les participants doivent être capables de :
    - Utiliser correctement les outils de zoom. 
 
 
+<a id="task-3"></a>
 ## Tâche 3 – Explorer les dates de prévision
 
 ### Instructions
@@ -111,7 +113,7 @@ Les participants doivent être capables de :
    - Quel jour de prévision présente le débit le plus élevé ? 
    - Les schémas de prévision sont-ils stables d’un jour à l’autre ? 
 
-
+<a id="task-4"></a>
 ## Tâche 4 – Analyser un événement actuel ou passé
 
 ### Instructions
@@ -132,6 +134,7 @@ Les participants doivent être capables de :
    - Quelle date correspond à la situation la plus critique ? 
 
 
+<a id="task-5"></a>
 ## Tâche 5 – Explorer les modèles disponibles
 
 ### Instructions
@@ -145,7 +148,7 @@ Les participants doivent être capables de :
    - Comment les prévisions varient-elles selon les modèles ? 
    - Quels sont les avantages de la prévision multi-modèles ? 
 
-
+<a id="task-6"></a>
 ## Tâche 6 – Interpréter les cartes de niveaux de sévérité
 
 ### Instructions
@@ -164,6 +167,7 @@ Les participants doivent être capables de :
    - Quels pays ou bassins semblent les plus affectés ? 
 
 
+<a id="task-7"></a>
 ## Tâche 7 – Identifier les zones à risque d’inondation
 
 ### Instructions
@@ -185,6 +189,7 @@ Les participants doivent être capables de :
    - Quels pays sont concernés ? 
    - Quelles actions opérationnelles pourraient être envisagées dans ces zones ? 
 
+<a id="task-8"></a>
 ## Tâche 8 – Analyser l’évolution de la sévérité selon les dates de prévision
 
 ### Instructions
