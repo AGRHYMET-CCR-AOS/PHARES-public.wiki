@@ -14,16 +14,17 @@ Les interfaces de programmation applicative (API) suivantes sont disponibles pou
 # Structure des données, dossiers et fichiers
 Chaque API contient des données pour une ou plusieurs zones de stockage ("storage zone"), c’est-à-dire une zone pour chaque chaîne de prévision dans le domaine géographique, ainsi qu’une zone de stockage supplémentaire pour les canevas de bulletins. Dans chaque chaîne de prévision, les données sont organisées en dossiers puis en fichiers individuels. Ces données, dossiers et fichiers dépendent du système de prévision auquel appartient la [chaîne de prévision](Mod%C3%A8les,-donn%C3%A9es-et-cha%C3%AEnes-de-pr%C3%A9vision), lequel est présenté séparément ci-dessous.
 
-## FANFAR system
-For the FANFAR-related forecasting chains data is structured in the following types of folders:
-1. One folder with static data for the selected forecast chain. This folder is named `_static`. 
-2. One folder for each day a forecast has been produced (the forecast issue date). These are named by the date, i.e. YYYYMMDD, e.g. `20260510`
-3. One folder containing the latest available forecasts, named `latest`.
+## Système FANFAR
+Pour les chaînes de prévision liées à FANFAR, les données sont structurées dans les types de dossiers suivants :
+1. Un dossier contenant les données statiques pour la chaîne de prévision sélectionnée. Ce dossier est nommé `_static`.
+2. Un dossier pour chaque jour où une prévision a été produite (la date d’émission de la prévision). Ces dossiers sont nommés selon la date, c’est-à-dire AAAAMMJJ, par exemple `20260510`.
+3. Un dossier contenant les dernières prévisions disponibles, nommé `latest`.
 
-### The following files are available in the folder with static data (no. 1)
-* `subbasins_pourpoint_coordinates.shp`: Shapefile with polygons of subbasins (catchments) in the hydrological model HYPE.
-* `stations-cout.gpkg`: GeoPackage file with points showing the locations of hydrometric stations in the hydrological model HYPE.
-* `thresholds-al-cout.txt`: Textfile containing the flood hazard alert level thresholds ("al") for discharge ("cout") from the HYPE model, for each subbasin. Note "alert level" and "severity level" are used interchangeably.
+### Les fichiers suivants sont disponibles dans le dossier contenant les données statiques (n° 1)
+
+* `subbasins_pourpoint_coordinates.shp` : fichier Shapefile contenant les polygones des sous-bassins versants (catchments) du modèle hydrologique HYPE.
+* `stations-cout.gpkg` : fichier GeoPackage contenant des points représentant l’emplacement des stations hydrométriques dans le modèle hydrologique HYPE.
+* `thresholds-al-cout.txt` : fichier texte contenant les seuils des niveaux d’alerte (« al ») de l’aléa d’inondation pour le débit (« cout ») issus du modèle HYPE, pour chaque sous-bassin. À noter que les termes « niveau d’alerte » et « niveau de sévérité » sont utilisés de manière interchangeable.
 
 ### The following files are available in the folders for a specific forecast issue date (no. 2)
 * One NetCDF file containing data for the forecast time period (1 to 10 day forward starting from the forecast issue date). The name of the file follows the following convention: `forecast_YYYY-MM-DDRX.nc`, where YYYY is year, MM is month, DD is day, and RX is the revision number of the file. For example `forecast_2026-05-10R1.nc` means the file contains data for the forecast issued on 2026-05-10 and for the forecast period. R1 means that it is the first version of the file (i.e. it has not been changed after being produced once). 
