@@ -21,31 +21,31 @@ Pour les chaînes de prévision liées à FANFAR, les données sont structurées
 3. Un dossier contenant les dernières prévisions disponibles, nommé `latest`.
 
 ### Les fichiers suivants sont disponibles dans le dossier contenant les données statiques (n° 1)
-
 * `subbasins_pourpoint_coordinates.shp` : fichier Shapefile contenant les polygones des sous-bassins versants (catchments) du modèle hydrologique HYPE.
 * `stations-cout.gpkg` : fichier GeoPackage contenant des points représentant l’emplacement des stations hydrométriques dans le modèle hydrologique HYPE.
 * `thresholds-al-cout.txt` : fichier texte contenant les seuils des niveaux d’alerte (« al ») de l’aléa d’inondation pour le débit (« cout ») issus du modèle HYPE, pour chaque sous-bassin. À noter que les termes « niveau d’alerte » et « niveau de sévérité » sont utilisés de manière interchangeable.
 
-### The following files are available in the folders for a specific forecast issue date (no. 2)
-* One NetCDF file containing data for the forecast time period (1 to 10 day forward starting from the forecast issue date). The name of the file follows the following convention: `forecast_YYYY-MM-DDRX.nc`, where YYYY is year, MM is month, DD is day, and RX is the revision number of the file. For example `forecast_2026-05-10R1.nc` means the file contains data for the forecast issued on 2026-05-10 and for the forecast period. R1 means that it is the first version of the file (i.e. it has not been changed after being produced once). 
-* One NetCDF file containing data for dates immediately before the forecast issue date, i.e. the analysis period used to initialize the model. The name of the file follows the following convention: `analysis_YYYY-MM-DDRX.nc`, where YYYY is year, MM is month, DD is day, and RX is the revision number of the file. For example `analysis_2026-05-10R2.nc` means the file contains data for the forecast issued on 2026-05-10 for the analysis period. R2 means that it is the second version of the file (i.e. it has been changed once after being produced initially).
+### Les fichiers suivants sont disponibles dans les dossiers correspondant à une date spécifique d’émission des prévisions (n° 2)
+* Un fichier NetCDF contenant les données pour la période de prévision (de 1 à 10 jours à partir de la date d’émission de la prévision). Le nom du fichier suit la convention suivante : `forecast_YYYY-MM-DDRX.nc`, où YYYY correspond à l’année, MM au mois, DD au jour et RX au numéro de révision du fichier. Par exemple, `forecast_2026-05-10R1.nc` signifie que le fichier contient les données de la prévision émise le 2026-05-10 pour la période de prévision. R1 signifie qu’il s’agit de la première version du fichier (c’est-à-dire qu’il n’a pas été modifié après sa production initiale).
+* Un fichier NetCDF contenant les données des dates immédiatement antérieures à la date d’émission de la prévision, c’est-à-dire la période d’analyse utilisée pour initialiser le modèle. Le nom du fichier suit la convention suivante : `analysis_YYYY-MM-DDRX.nc`, où YYYY correspond à l’année, MM au mois, DD au jour et RX au numéro de révision du fichier. Par exemple, `analysis_2026-05-10R2.nc` signifie que le fichier contient les données de la prévision émise le 2026-05-10 pour la période d’analyse. R2 signifie qu’il s’agit de la deuxième version du fichier (c’est-à-dire qu’il a été modifié une fois après sa production initiale).
 
-The NetCDF files have dimensions time and id, where id corresponds to the subbasin id in `subbasins_pourpoint_coordinates.shp` and stations-cout.gpkg. the NetCDF files contain a number of variables. The most important are the following:
-* `cout`: HYPE variable for simulated streamflow (discharge, m3/s), at the outlet of each subbasin. 
-* `cout_AL_QC`: Streamflow categorized into alert levels (AL) based on flood hazard thresholds. Valid at the outlet of each subbasin. Note "alert level" and "severity level" are used interchangeably. QC means that for some subbasins (mainly dry areas), the threshold method (return periods estimated by GEV) is not able to define thresholds accurately ("Disqualified alert levels"). 
-* `cout_AL`: Streamflow categorized into alert levels (AL) based on flood hazard thresholds. Unlike cout_AL_QC, this variable is not filtered for cases where the threshold method is inaccurate. 
-* `cout_AL_thresholds_1`, `cout_AL_thresholds_2` and `cout_AL_thresholds_3`: threshold values used to categorize streamflow when creating `cout_AL_QC` and `cout_AL`
-* `cprc`: HYPE variable for precipitation (mm/day) in each subbasin.
-* `upcprc`: HYPE variable for upstream precipitation, i.e. the area-weighted averaage precipitation in the entire upstream area of the catchment above the selected subbasin (mm/day).
-* `cros`: HYPE variable for surface runoff (mm/day) in each subbasin.
-* `evap`: HYPE variable for actual evaporation (mm/day) in each subbasin.
-* `corl`: HYPE variable for water level of the river at the outlet of the subbasin (m above global reference, usually sea level)  Available only in selected subbasins where a rating curve is present.
-* `crrl`: HYPE variable for water level of the river at the outlet of the subbasin. Here the unit is in the local reference system, usually cm above local reference, typically the zero-level of a local gauge. `crrl` is available only in selected subbasins where a rating curve is present.
+Les fichiers NetCDF possèdent les dimensions `time` et `id`, où `id` correspond à l’id du sous-bassin dans `subbasins_pourpoint_coordinates.shp` et `stations-cout.gpkg`. Les fichiers NetCDF contiennent plusieurs variables. Les plus importantes sont les suivantes :
+* `cout` : variable HYPE correspondant au débit simulé des cours d’eau (débit, m³/s) à l’exutoire de chaque sous-bassin.
+* `cout_AL_QC` : débit classé en niveaux d’alerte (AL) sur la base des seuils d’aléa d’inondation. Valide à l’exutoire de chaque sous-bassin. À noter que les termes « niveau d’alerte » et « niveau de sévérité » sont utilisés de manière interchangeable. QC signifie que, pour certains sous-bassins (principalement dans les zones arides), la méthode de définition des seuils (périodes de retour estimées par GEV) ne permet pas de définir les seuils avec précision (« Disqualified alert levels »).
+* `cout_AL` : débit classé en niveaux d’alerte (AL) sur la base des seuils d’aléa d’inondation. Contrairement à `cout_AL_QC`, cette variable n’est pas filtrée pour les cas où la méthode de seuil est imprécise.
+* `cout_AL_thresholds_1`, `cout_AL_thresholds_2` et `cout_AL_thresholds_3` : valeurs seuils utilisées pour classer le débit lors de la création de `cout_AL_QC` et `cout_AL`.
+* `cprc` : variable HYPE correspondant aux précipitations (mm/jour) dans chaque sous-bassin.
+* `upcprc` : variable HYPE correspondant aux précipitations en amont, c’est-à-dire la moyenne des précipitations sur l’ensemble de la zone amont du sous-bassin sélectionné (mm/jour).
+* `cros` : variable HYPE correspondant au ruissellement de surface (mm/jour) dans chaque sous-bassin.
+* `evap` : variable HYPE correspondant à l’évaporation (mm/jour) dans chaque sous-bassin.
+* `corl` : variable HYPE correspondant au niveau d’eau du cours d’eau à l’exutoire du sous-bassin (mètres au-dessus de la référence globale, généralement le niveau de la mer). Disponible uniquement dans certains sous-bassins où une courbe de tarage est présente.
+* `crrl` : variable HYPE correspondant au niveau d’eau du cours d’eau à l’exutoire du sous-bassin. Ici, l’unité correspond au système de référence local, généralement en cm au-dessus de la référence locale, typiquement le zéro d’une station hydrométrique locale. `crrl` est disponible uniquement dans certains sous-bassins où une courbe de tarage est présente.
 
-### The following files are available in the folder `latest` (no. 3)
-* NetCDF files for the latest forecast issue date. A copy of the forecast*.nc and analysis*.nc files for the latest date
+### Les fichiers suivants sont disponibles dans le dossier `latest` (n° 3)
+* Fichiers NetCDF correspondant à la dernière date d’émission des prévisions. Il s’agit d’une copie des fichiers `forecast*.nc` et `analysis*.nc` pour la date la plus récente.
 
-# Notes regarding specific API endpoints
+# Notes concernant certains points d’accès API spécifiques
 ## Visualisation > Generate map
-* Once you have selected a variable (see list above) you should use an appropriate color map (cmap) that fits with this variable. For continous variables, use continuous color maps; and for categorical variables use categorical colour maps. 
-* For the variable `cout_AL_QC` and `cout_AL`, we recommend to use the custom color map that shows the categories in the same way as on the visualisation portal. I.e. use `cout_AL_QC-polygon.xml` as cmap.
+* Une fois qu’une variable a été sélectionnée (voir la liste ci-dessus), il convient d’utiliser une palette de couleurs appropriée (`cmap`) adaptée à cette variable. Pour les variables continues, utilisez des palettes de couleurs continues ; pour les variables catégorielles, utilisez des palettes de couleurs catégorielles.
+* Pour le variables `cout_AL_QC`, nous recommandons d’utiliser la palette de couleurs personnalisée qui affiche les catégories de la même manière que sur le portail de visualisation, c’est-à-dire utiliser `cout_AL_QC-polygon.xml` comme `cmap`.
+
