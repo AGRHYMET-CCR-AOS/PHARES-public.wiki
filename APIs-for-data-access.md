@@ -40,11 +40,12 @@ The NetCDF files have dimensions time and id, where id corresponds to the subbas
 * `cros`: HYPE variable for surface runoff (mm/day) in each subbasin.
 * `evap`: HYPE variable for actual evaporation (mm/day) in each subbasin.
 * `corl`: HYPE variable for water level of the river at the outlet of the subbasin (m above global reference, usually sea level)  Available only in selected subbasins where a rating curve is present.
-* 'crrl': HYPE variable for water level of the river at the outlet of the subbasin. Here the unit is in the local reference system, usually cm above local reference, typically the zero-level of a local gauge. `crrl` is available only in selected subbasins where a rating curve is present.
+* `crrl`: HYPE variable for water level of the river at the outlet of the subbasin. Here the unit is in the local reference system, usually cm above local reference, typically the zero-level of a local gauge. `crrl` is available only in selected subbasins where a rating curve is present.
 
 ### The following files are available in the folder `latest` (no. 3)
 * NetCDF files for the latest forecast issue date. A copy of the forecast*.nc and analysis*.nc files for the latest date
 
-# Notes regarding the Visualisation API endpoint (Generate map)
+# Notes regarding specific API endpoints
+## Visualisation > Generate map
 * Once you have selected a variable (see list above) you should use an appropriate color map (cmap) that fits with this variable. For continous variables, use continuous color maps; and for categorical variables use categorical colour maps. 
 * For the variable `cout_AL_QC` and `cout_AL`, we recommend to use the custom color map that shows the categories in the same way as on the visualisation portal. I.e. use `cout_AL_QC-polygon.xml` as cmap.
