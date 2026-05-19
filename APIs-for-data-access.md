@@ -39,4 +39,4 @@ The NetCDF files have dimensions time and id, where id corresponds to the subbas
 * `cros`: HYPE variable for surface runoff (mm/day) in each subbasin.
 * `evap`: HYPE variable for actual evaporation (mm/day) in each subbasin.
 * `corl`: HYPE variable for water level of the river at the outlet of the subbasin (m above global reference, usually sea level)  Available only in selected subbasins where a rating curve is present.
-* 'crrl': HYPE variable for water level of the river at the outlet of the subbasin (m above local reference, typically the zero-level of a local gauge.)  Available only in selected subbasins where a rating curve is present.
+* 'crrl': HYPE variable for water level of the river at the outlet of the subbasin. Here the unit is in the local reference system, usually cm above local reference, typically the zero-level of a local gauge. `crrl` is available only in selected subbasins where a rating curve is present.
