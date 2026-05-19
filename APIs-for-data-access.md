@@ -16,16 +16,17 @@ The following Application Programming Interfaces (APIs) are available to access 
 Each API contains data for one or more storage zones, i.e. one zone for each forecasting chain in the geographic domain, and an additional storage zone for bulletin templates. In each forecasting chain the data is structured into folders and then individual files. These data, folders and files depend on the forecasting system which the [forecasting chain](Models,-data-and-forecasting-chains) belongs to, which is presented separately below.
 
 ## FANFAR system
-For the FANFAR-related forecasting chains data is structured in two types of folders:
+For the FANFAR-related forecasting chains data is structured in the following types of folders:
 1. One folder with static data for the selected forecast chain. This folder is named `_static`. 
 2. One folder for each day a forecast has been produced (the forecast issue date). These are named by the date, i.e. YYYYMMDD, e.g. `20260510`
+3. One folder containing the latest available forecasts, named `latest`.
 
-The following files are available in the folder with static data (no. 1):
+### The following files are available in the folder with static data (no. 1):
 * `subbasins_pourpoint_coordinates.shp`: Shapefile with polygons of subbasins (catchments) in the hydrological model HYPE.
 * `stations-cout.gpkg`: GeoPackage file with points showing the locations of hydrometric stations in the hydrological model HYPE.
 * `thresholds-al-cout.txt`: Textfile containing the flood hazard alert level thresholds ("al") for discharge ("cout") from the HYPE model, for each subbasin. Note "alert level" and "severity level" are used interchangeably.
 
-The following files are available in the folders for a specific forecast issue date (no. 2):
+### The following files are available in the folders for a specific forecast issue date (no. 2):
 * One NetCDF file containing data for the forecast time period (1 to 10 day forward starting from the forecast issue date). The name of the file follows the following convention: `forecast_YYYY-MM-DDRX.nc`, where YYYY is year, MM is month, DD is day, and RX is the revision number of the file. For example `forecast_2026-05-10R1.nc` means the file contains data for the forecast issued on 2026-05-10 and for the forecast period. R1 means that it is the first version of the file (i.e. it has not been changed after being produced once). 
 * One NetCDF file containing data for dates immediately before the forecast issue date, i.e. the analysis period used to initialize the model. The name of the file follows the following convention: `analysis_YYYY-MM-DDRX.nc`, where YYYY is year, MM is month, DD is day, and RX is the revision number of the file. For example `analysis_2026-05-10R2.nc` means the file contains data for the forecast issued on 2026-05-10 for the analysis period. R2 means that it is the second version of the file (i.e. it has been changed once after being produced initially).
 
@@ -40,3 +41,6 @@ The NetCDF files have dimensions time and id, where id corresponds to the subbas
 * `evap`: HYPE variable for actual evaporation (mm/day) in each subbasin.
 * `corl`: HYPE variable for water level of the river at the outlet of the subbasin (m above global reference, usually sea level)  Available only in selected subbasins where a rating curve is present.
 * 'crrl': HYPE variable for water level of the river at the outlet of the subbasin. Here the unit is in the local reference system, usually cm above local reference, typically the zero-level of a local gauge. `crrl` is available only in selected subbasins where a rating curve is present.
+
+### The following files are available in the folder `latest`
+* NetCDF files for the latest forecast issue date. A copy of the forecast*.nc and analysis*.nc files for the latest date
