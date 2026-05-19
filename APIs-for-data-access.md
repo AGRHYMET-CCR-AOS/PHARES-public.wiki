@@ -23,8 +23,15 @@ There are two types of folders:
 The following files are available in the folder with static data (no. 1)
 * `subbasins_pourpoint_coordinates.shp`: Shapefile with polygons of subbasins (catchments) in the hydrological model HYPE.
 * `stations-cout.gpkg`: GeoPackage file with points showing the locations of hydrometric stations in the hydrological model HYPE.
-* `thresholds-al-cout.txt`: Textfile containing the flood hazard severity thresholds ("al") for discharge ("cout") from the HYPE model, for each subbasin. 
+* `thresholds-al-cout.txt`: Textfile containing the flood hazard alert level thresholds ("al") for discharge ("cout") from the HYPE model, for each subbasin. Note "alert level" and "severity level" are used interchangeably.
 
 The following files are available in the folders for a specific forecast issue date
 * One NetCDF file containing data for the forecast time period (1 to 10 day forward starting from the forecast issue date). The name of the file follows the following convention: `forecast_YYYY-MM-DDRX.nc`, where YYYY is year, MM is month, DD is day, and RX is the release version number of the file. For example `forecast_2026-05-10R1.nc` means the file contains data for the forecast issued on 2026-05-10 and for the forecast period. R1 means that it is the first version of the file (i.e. it has not been changed after being produced once). 
 * One NetCDF file containing data for dates immediately before the forecast issue date, i.e. the analysis period used to initialize the model. The name of the file follows the following convention: `analysis_YYYY-MM-DDRX.nc`, where YYYY is year, MM is month, DD is day, and RX is the release version number of the file. For example `analysis_2026-05-10R2.nc` means the file contains data for the forecast issued on 2026-05-10 for the analysis period. R2 means that it is the second version of the file (i.e. it has been changed once after being produced initially).
+
+The NetCDF files contain a number of variables. The most important are the following:
+* `cout`: HYPE variable for streamflow, at the outlet of each subbasin (discharge, m3/s). 
+* `cout_AL_QC`: Streamflow categorized into alert levels (AL) based on flood hazard thresholds. QC means that for some subbasins (mainly dry areas), the threshold method (return periods estimated by GEV) is not able to define thresholds accurately ("Disqualified alert levels"). Note "alert level" and "severity level" are used interchangeably.
+* `cout_AL`: Streamflow categorized into alert levels (AL) based on flood hazard thresholds. Unlike cout_AL_QC, this variable is not filtered for cases where the threshold method is inaccurate. 
+* `cprc`: HYPE variable for precipitation for each specific subbasin (mm/timestep)
+* `upcprc`: HYPE variable for upstream precipitation, i.e. the precipitation in the entire upstream area of the catchment above (and including) the selected catchment (mm/timestep).
