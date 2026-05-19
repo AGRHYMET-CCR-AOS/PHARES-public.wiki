@@ -17,10 +17,10 @@ Each API contains data for one or more storage zones, i.e. [forecasting chains](
 
 ## FANFAR system
 There are two types of folders:
-1. One folder with static data for the selected forecast chain. This folder is named __static_. 
-2. Folders with forecast for a specific forecast issue date. These are named by the date, i.e. YYYYMMDD, e.g. _20250815_
+1. One folder with static data for the selected forecast chain. This folder is named `_static`. 
+2. Folders with forecast for a specific forecast issue date. These are named by the date, i.e. YYYYMMDD, e.g. `20250815`
 
 The following data is available in the static folder (no. 1)
-* _subbasins_pourpoint_coordinates.shp_: Shapefile with polygons of subbasins (catchments) in the hydrological model HYPE.
-* _stations-cout.gpkg_: GeoPackage file with points showing the locations of hydrometric stations in the hydrological model HYPE.
-* _thresholds-al-cout.txt_: Textfile containing the flood hazard severity thresholds ("al") for discharge ("cout") from the HYPE model, for each subbasin. 
+* `subbasins_pourpoint_coordinates.shp`: Shapefile with polygons of subbasins (catchments) in the hydrological model HYPE.
+* `stations-cout.gpkg`: GeoPackage file with points showing the locations of hydrometric stations in the hydrological model HYPE.
+* `thresholds-al-cout.txt`: Textfile containing the flood hazard severity thresholds ("al") for discharge ("cout") from the HYPE model, for each subbasin. 
