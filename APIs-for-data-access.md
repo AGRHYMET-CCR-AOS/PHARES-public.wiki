@@ -6,7 +6,7 @@ The following Application Programming Interfaces (APIs) are available to access 
 | Name | Access | Geographic domain | Status | Link |
 | ------ | ------ | ------ | ------ | ------ |
 | Demo | Open | West Africa and Sahel | Selected dates | https://api-demo-89447740177.europe-west4.run.app/api/ |
-| WAS | Restricted | West Africa and Sahel | Operational data | https://api-was-89447740177.europe-west4.run.app/api/ |
+| WAS | Restricted | West Africa and Sahel | Operational data | https://api-was.phares-agrhymet.cilss.int/ |
 | BFA | Restricted | Burkina Faso | Operational data | https://api-bf-89447740177.europe-west4.run.app/api/ |
 
 
