@@ -1,5 +1,5 @@
 # Des API de PHARES
-Les interfaces de programmation applicative (API) suivantes sont disponibles pour accéder aux données de prévision provenant des différentes chaînes de prévision dans PHARES.
+Les interfaces de programmation applicative (API) suivantes sont disponibles pour accéder aux données de prévision provenant des différentes [chaînes de prévision](Mod%C3%A8les,-donn%C3%A9es-et-cha%C3%AEnes-de-pr%C3%A9vision) dans PHARES.
 
 | Nom | Accès | Domaine géographique| État | Lien|
 | ------ | ------ | ------ | ------ | ------ |
