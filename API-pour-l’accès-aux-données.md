@@ -5,7 +5,7 @@ Les interfaces de programmation applicative (API) suivantes sont disponibles pou
 | Nom | Accès | Domaine géographique| État | Lien|
 | ------ | ------ | ------ | ------ | ------ |
 | Demo | Ouvert | Afrique de l’Ouest et Sahel | Dates sélectionnées | https://api-demo-89447740177.europe-west4.run.app/api/ |
-| WAS | Restreint | Afrique de l’Ouest et Sahel | Données opérationnelles | https://api-was-89447740177.europe-west4.run.app/api/ |
+| WAS | Restreint | Afrique de l’Ouest et Sahel | Données opérationnelles | https://api-was.phares-agrhymet.cilss.int/ |
 | BFA | Restreint | Burkina Faso | Données opérationnelles | https://api-bf-89447740177.europe-west4.run.app/api/ |
 
 
