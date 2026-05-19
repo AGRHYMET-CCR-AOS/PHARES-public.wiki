@@ -56,7 +56,7 @@ Fig. Vue d’ensemble de la plateforme
 
 # 4. Tâches pratiques de l’exercice
 
-   - [Tâche 1 – Ouvrir la plateforme](#tache-1--ouvrir-la-plateforme)
+   - [Tâche 1 – Ouvrir la plateforme](#task-1)
    - [Tâche 2 – Naviguer sur la carte](#tache-2--naviguer-sur-la-carte)
    - [Tâche 3 – Explorer les dates de prévision](#tache-3--explorer-les-dates-de-prevision)
    - [Tâche 4 – Analyser un événement actuel ou passé](#tache-4--analyser-un-evenement-actuel-ou-passe)
@@ -65,7 +65,7 @@ Fig. Vue d’ensemble de la plateforme
    - [Tâche 7 – Identifier les zones à risque d’inondation](#tache-7--identifier-les-zones-a-risque-dinondation)
    - [Tâche 8 – Analyser l’évolution de la sévérité selon les dates de prévision](#tache-8--analyser-levolution-de-la-severite-selon-les-dates-de-prevision)
 
-
+<a id="task-1"></a>
 ## Tâche 1 – Ouvrir la plateforme
 
 ### Instructions
