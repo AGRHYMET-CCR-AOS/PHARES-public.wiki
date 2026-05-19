@@ -44,3 +44,7 @@ The NetCDF files have dimensions time and id, where id corresponds to the subbas
 
 ### The following files are available in the folder `latest` (no. 3)
 * NetCDF files for the latest forecast issue date. A copy of the forecast*.nc and analysis*.nc files for the latest date
+
+# Notes for the Visualisation API endpoint (Generate map)
+* Once you have selected a variable (see list above) you should use an appropriate color map (cmap) that fits with this variable. For continous variables, use continuous color maps; and for categorical variables use categorical colour maps. 
+* For the variable `cout_AL_QC` and `cout_AL`, we recommend to use the custom color map that shows the categories in the same way as on the visualisation portal. I.e. use `cout_AL_QC-polygon.xml` as cmap.
