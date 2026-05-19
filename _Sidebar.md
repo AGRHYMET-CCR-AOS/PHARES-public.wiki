@@ -25,16 +25,14 @@
 - [Système FANFAR](Syst%C3%A8me-FANFAR)
 - [Modèles, données et chaînes de prévision](Mod%C3%A8les,-donn%C3%A9es-et-cha%C3%AEnes-de-pr%C3%A9vision)
 - [Terminologie](Terminology)
-- [Exercises](Exercises)
-  - Account Configuration
-    - [How to link e‐mail to Google](How-to-link-e‐mail-to-Google)
-  - Web Portal Navigation
-    - [Exercise 01 – Web Portal Navigation](Exercise-01-Web-Portal-Navigation)
-  - Flood Risk Analysis
-    - [Exercise 02 – Flood Risk Analysis](Exercise-02-Flood-Risk-Analysis)
-  - Time Series Analysis
-    - [Exercise 03 – Time Series Analysis](Exercise-03-Time-Series-Analysis)
-
+- [Exercices](Exercises)
+  - Configuration du compte
+    - [Comment lier une adresse e-mail à Google](How-to-link-e‐mail-to-Google)
+  - Navigation dans le portail web et analyse du risque d’inondation
+    - [Exercice 01 – Navigation dans le portail web](Exercise-01-Web-Portal-Navigation)
+  - Extraction et traitement des données
+    - [Exercice 02 – Extraction et traitement des données avec FastAPI](Exercise-02-Data-Extraction-and-Processing-with-FastAPI)
+    - [Exercice 03 – Analyse des séries temporelles](Exercise-03-Time-Series-Analysis)
 
 
 ## Search
