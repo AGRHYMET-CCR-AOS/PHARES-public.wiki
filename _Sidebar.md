@@ -8,7 +8,7 @@
 - [FANFAR system](FANFAR-system)
 - [Models, data and forecasting chains](Models,-data-and-forecasting-chains)
 - [Terminology](Terminology)
-- [Exercises](Exercises)
+- Exercises
   - Account Configuration
     - [How to link e‐mail to Google](How-to-link-e‐mail-to-Google)
   - Web Portal Navigation & Flood Risk Analysis
@@ -25,7 +25,7 @@
 - [Système FANFAR](Syst%C3%A8me-FANFAR)
 - [Modèles, données et chaînes de prévision](Mod%C3%A8les,-donn%C3%A9es-et-cha%C3%AEnes-de-pr%C3%A9vision)
 - [Terminologie](Terminology)
-- [Exercices](Exercises)
+- Exercices
   - Configuration du compte
     - [Comment lier une adresse e-mail à Google](How-to-link-e‐mail-to-Google)
   - Navigation dans le portail web et analyse du risque d’inondation
