@@ -11,8 +11,8 @@ Les interfaces de programmation applicative (API) suivantes sont disponibles pou
 - Assurez-vous d’avoir un compte lié à Google. Voir [comment lier une adresse e-mail à Google](How-to-link-e‐mail-to-Google).
 - [Contactez-nous](Contact) pour demander un accès
 
-# Data structure, folders and files
-Each API contains data for one or more storage zones, i.e. one zone for each forecasting chain in the geographic domain, and an additional storage zone for bulletin templates. In each forecasting chain the data is structured into folders and then individual files. These data, folders and files depend on the forecasting system which the [forecasting chain](Models,-data-and-forecasting-chains) belongs to, which is presented separately below.
+# Structure des données, dossiers et fichiers
+Chaque API contient des données pour une ou plusieurs zones de stockage ("storage zone"), c’est-à-dire une zone pour chaque chaîne de prévision dans le domaine géographique, ainsi qu’une zone de stockage supplémentaire pour les canevas de bulletins. Dans chaque chaîne de prévision, les données sont organisées en dossiers puis en fichiers individuels. Ces données, dossiers et fichiers dépendent du système de prévision auquel appartient la [chaîne de prévision](Mod%C3%A8les,-donn%C3%A9es-et-cha%C3%AEnes-de-pr%C3%A9vision), lequel est présenté séparément ci-dessous.
 
 ## FANFAR system
 For the FANFAR-related forecasting chains data is structured in the following types of folders:
