@@ -1,5 +1,5 @@
 # 1. Objective
-The objective of this exercise is to help participants understand how to use the PHARES FastAPI service to access, download and process forecast data for operational use.
+The objective of this exercise is to help participants understand how to use the [PHARES API services](APIs-for-data-access) to access, download and process forecast data for operational use.
 By the end of the exercise, participants should be able to:
    - explore available API endpoints; 
    - identify available storage zones; 
