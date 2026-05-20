@@ -4,9 +4,9 @@ The following Application Programming Interfaces (APIs) are available to access 
 
 | Name | Access | Geographic domain | Status | Link |
 | ------ | ------ | ------ | ------ | ------ |
-| Demo | Open | West Africa and Sahel | Selected dates | https://api-demo-89447740177.europe-west4.run.app/api/ |
+| Demo | Open | West Africa and Sahel | Selected dates | http://api-demo.phares-agrhymet.cilss.int/ |
 | WAS | Restricted | West Africa and Sahel | Operational data | https://api-was.phares-agrhymet.cilss.int/ |
-| BFA | Restricted | Burkina Faso | Operational data | https://api-bf-89447740177.europe-west4.run.app/api/ |
+| BFA | Restricted | Burkina Faso | Operational data | https://api-bfa.phares-agrhymet.cilss.int/ |
 
 # Access
 - Make sure to have an account linked to Google. See [how to link email to Google](How-to-link-e‐mail-to-Google).
