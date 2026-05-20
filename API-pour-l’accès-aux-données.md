@@ -49,3 +49,5 @@ Les fichiers NetCDF possèdent les dimensions `time` et `id`, où `id` correspon
 * Une fois qu’une variable a été sélectionnée (voir la liste ci-dessus), il convient d’utiliser une palette de couleurs appropriée (`cmap`) adaptée à cette variable. Pour les variables continues, utilisez des palettes de couleurs continues ; pour les variables catégorielles, utilisez des palettes de couleurs catégorielles.
 * Pour le variables `cout_AL_QC`, nous recommandons d’utiliser la palette de couleurs personnalisée qui affiche les catégories de la même manière que sur le portail de visualisation, c’est-à-dire utiliser `cout_AL_QC-polygon.xml` comme `cmap`.
 
+# Exercises
+* [Data Extraction and Processing with FastAPI](Exercise-02-Data-Extraction-and-Processing-with-FastAPI)
