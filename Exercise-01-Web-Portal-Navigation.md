@@ -9,7 +9,7 @@ The objective of this practical exercise is to familiarize participants with the
    * Identify potential flood-risk areas.
 
 # 2. Access to the Platform
-Participants should open the PHARES platform using the following link: [PHARES Web Portal](https://vis.phares-agrhymet.cilss.int/10d-forecast-frontend/service/10d-forecast/)
+Participants should open the PHARES platform using the following link: [PHARES Web Portal](https://phares-agrhymet.cilss.int)
 
 # 3. Overview of the PHARES Interface
 The platform interface is composed of several operational components.
