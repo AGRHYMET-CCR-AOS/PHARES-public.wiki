@@ -13,4 +13,5 @@ Le portail web de visualisation utilise des formats d’entrée standard (actuel
 <img width="561" height="426" alt="image" src="https://github.com/user-attachments/assets/2ca7a82c-176e-4ad3-90bb-5a38712a6587" />
 
 
-## How to 
+## Exercises
+* [Exercice-01-–-Navigation-dans-le-portail-web](Exercice-01-–-Navigation-dans-le-portail-web)
