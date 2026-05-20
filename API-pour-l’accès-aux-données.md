@@ -3,9 +3,9 @@ Les interfaces de programmation applicative (API) suivantes sont disponibles pou
 
 | Nom | Accès | Domaine géographique| État | Lien|
 | ------ | ------ | ------ | ------ | ------ |
-| Demo | Ouvert | Afrique de l’Ouest et Sahel | Dates sélectionnées | https://api-demo-89447740177.europe-west4.run.app/api/ |
+| Demo | Ouvert | Afrique de l’Ouest et Sahel | Dates sélectionnées | http://api-demo.phares-agrhymet.cilss.int/ |
 | WAS | Restreint | Afrique de l’Ouest et Sahel | Données opérationnelles | https://api-was.phares-agrhymet.cilss.int/ |
-| BFA | Restreint | Burkina Faso | Données opérationnelles | https://api-bf-89447740177.europe-west4.run.app/api/ |
+| BFA | Restreint | Burkina Faso | Données opérationnelles | https://api-bfa.phares-agrhymet.cilss.int/ |
 
 # Access
 - Assurez-vous d’avoir un compte lié à Google. Voir [comment lier une adresse e-mail à Google](How-to-link-e‐mail-to-Google).
