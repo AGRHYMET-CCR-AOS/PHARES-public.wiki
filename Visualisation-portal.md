@@ -12,4 +12,5 @@ The web visualisation portal uses standard input formats (currently shapefiles, 
 <img width="526" height="426" alt="image" src="https://github.com/user-attachments/assets/2ca7a82c-176e-4ad3-90bb-5a38712a6587" />
 
 
-## How to 
+## User guide & exercises
+* [Exercise 01 Web Portal Navigation](Exercise-01-Web-Portal-Navigation)
