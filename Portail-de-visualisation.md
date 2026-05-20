@@ -14,4 +14,4 @@ Le portail web de visualisation utilise des formats d’entrée standard (actuel
 
 
 ## Exercises
-* [Exercice-01-–-Navigation-dans-le-portail-web](Exercice-01-–-Navigation-dans-le-portail-web)
+* [Navigation dans le portail web](Exercice-01-–-Navigation-dans-le-portail-web)
