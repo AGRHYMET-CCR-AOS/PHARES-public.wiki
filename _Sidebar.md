@@ -27,7 +27,7 @@
 - [Terminologie](Terminology)
 - Exercices
   - Configuration du compte
-    - [Comment lier une adresse e-mail à Google](Comment-lier-une-adresse-e-mail-a-Google)
+    - [Comment lier une adresse e-mail à Google](Comment-lier-une-adresse-e%E2%80%90mail-%C3%A0-Google)
   - Navigation dans le portail web et analyse du risque d’inondation
     - [Exercice 01 – Navigation dans le portail web](Exercice-01-–-Navigation-dans-le-portail-web)
   - Extraction et traitement des données
